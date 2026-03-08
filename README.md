@@ -1,76 +1,151 @@
-# 🎬 Anime.js - Animation Engine Showcase
+<div align="center">
 
-> A locally hosted version of the **Anime.js** animation engine website, featuring stunning 3D models, smooth scroll animations, and a comprehensive documentation hub.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,40:1a0a00,80:3d1a00,100:ff6b35&height=220&section=header&text=Anime.js%20Clone&fontSize=58&fontColor=ff6b35&animation=fadeIn&fontAlignY=38&desc=🎬%20Animation%20Engine%20Showcase%20%7C%20Three.js%20r172%20%2B%20Draco%20%2B%2022%20GLB%20Models&descAlignY=60&descColor=aaaaaa&descSize=14" width="100%"/>
 
-![Anime.js v4 Preview](assets/images/preview.png)
+</div>
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=FF6B35&center=true&vCenter=true&width=800&lines=🎬+Anime.js+v4.0.0+Website+—+Locally+Hosted+%26+Enhanced;🧊+22+Recovered+3D+GLB+Models+with+Draco+Compression;📷+Custom+Camera+Lens+3D+Model+Added;🌊+Scroll+Animations+%2B+IntersectionObserver+Triggers;⚡+Three.js+r172+%2B+GLTF%2FGLB+Pipeline;🛠️+Custom+fix-layers.css+%2B+Routing+Patches;🎯+11+Interactive+API+Modules+with+Live+Demos)](https://git.io/typing-svg)
+
+</div>
+
+<div align="center">
+
+![Anime.js](https://img.shields.io/badge/Anime.js-v4.0.0-ff6b35?style=for-the-badge)
+![Three.js](https://img.shields.io/badge/Three.js-r172-000000?style=for-the-badge&logo=three.js&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-Server-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Draco](https://img.shields.io/badge/Draco-Compression-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
+</div>
+
+<div align="center">
+
+[![Star](https://img.shields.io/github/stars/Tcode-Motion/animejs.com-clone?style=for-the-badge&color=yellow)](https://github.com/Tcode-Motion/animejs.com-clone/stargazers)
+[![Commits](https://img.shields.io/github/commit-activity/t/Tcode-Motion/animejs.com-clone?style=for-the-badge&color=ff6b35&label=Commits)](https://github.com/Tcode-Motion/animejs.com-clone/commits)
+[![Original](https://img.shields.io/badge/🌐_Original-animejs.com-ff6b35?style=for-the-badge)](https://animejs.com/)
+[![Author](https://img.shields.io/badge/Author-Tcode--Motion-181717?style=for-the-badge&logo=github)](https://github.com/Tcode-Motion)
+
+</div>
 
 ---
 
-## 🚀 About This Project
+<div align="center">
 
-This is a customized local deployment of the [Anime.js](https://animejs.com/) website — a fast, lightweight JavaScript animation library. The project showcases the full power of Anime.js through interactive 3D models, scroll-based animations, and beautifully crafted UI components.
+```
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║   The Anime.js website — recovered, patched, and enhanced.           ║
+║   22 GLB models. 11 API modules. Full docs. Runs locally.            ║
+║                                              — Tcode-Motion ⚡        ║
+╚══════════════════════════════════════════════════════════════════════╝
+```
 
-### 👤 Maintained by
+</div>
 
-**Tanmoy** — Developer focused on Automation, AI, and Innovation.
+---
 
-- 🧠 **Project JARVIS**: Building a personal AI assistant in Python
-- 💻 **Stark OS**: Developing a Sci-Fi User Interface for web environments
-- 🎨 **3D Visuals**: Creating particle systems using Three.js
-- 🛡️ **Security**: Exploring penetration testing with Termux tools
+## 📸 Preview
 
-📎 [GitHub Profile](https://github.com/Tcode-Motion)
+<div align="center">
+
+![Anime.js Clone Preview](https://raw.githubusercontent.com/Tcode-Motion/animejs.com-clone/master/Screenshot%202026-02-11%20001134.png)
+
+</div>
+
+---
+
+## 🚀 About
+
+A fully patched, locally-hostable clone of the [Anime.js v4](https://animejs.com/) website — the world's most popular JavaScript animation engine. This project recovers all 22 Draco-compressed GLB 3D models, fixes all broken paths, adds a custom Camera Lens model, resolves Z-index layer conflicts, and serves the complete documentation hub including the interactive Easing Editor.
+
+> 🎯 *All 22 models recovered. All paths fixed. Full docs. Fully yours.*
 
 ---
 
 ## ✨ Features
 
 | Feature | Description |
-|---------|-------------|
-| 🎨 **3D Models** | Interactive GLB models with Draco compression (Recovered & Functional) |
-| 🌊 **Scroll Animations** | Smooth scroll-triggered reveals and transitions |
-| ⚡ **Anime.js v4** | Latest animation engine with Timeline, Stagger, and more |
+|:---|:---|
+| 🧊 **22 GLB Models** | All interactive 3D module models recovered with Draco compression — fully functional |
+| 🌊 **Scroll Animations** | Smooth scroll-triggered reveals and IntersectionObserver transitions |
+| ⚡ **Anime.js v4.0.0** | Latest animation engine — Timeline, Stagger, Spring, Draggable and more |
 | 📱 **Responsive** | Works on desktop and mobile browsers |
-| 🎯 **Interactive Demos** | Live code examples for every API feature |
-| 🛠️ **Layer Fix** | Custom `fix-layers.css` to resolve visibility and Z-index stacking |
-| 📷 **Camera Lens** | Added high-visibility 3D Camera Model for enhanced interaction |
+| 🎯 **Interactive Demos** | Live code examples for every API feature in the documentation |
+| 🛠️ **Layer Fix** | Custom `fix-layers.css` resolves Z-index stacking and visibility conflicts |
+| 📷 **Camera Lens Model** | Custom high-visibility 3D Camera Model added for enhanced hero interaction |
+| 📖 **Full Docs Hub** | Complete documentation pages including Easing Editor and Learn section |
+| 🎞️ **Frame Extractor** | Built-in `video-frame-extractor.html` + `extract_frames.py` utility tools |
+| 🏛️ **Version Archive** | Includes `v2/` and `v3/` legacy Anime.js website versions |
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Animation Engine**: [Anime.js v4.0.0](https://animejs.com/)
-- **3D Rendering**: Three.js r172 with GLTF/GLB + Draco compression
-- **Frontend**: Vanilla HTML, CSS (Fixed Pathing), JavaScript
-- **Local Server**: Python HTTP Server
+<div align="center">
+
+![Anime.js](https://img.shields.io/badge/Anime.js-v4.0.0-ff6b35?style=for-the-badge)
+![Three.js](https://img.shields.io/badge/Three.js-r172-000000?style=for-the-badge&logo=three.js&logoColor=white)
+![Draco](https://img.shields.io/badge/Draco-WASM-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Python](https://img.shields.io/badge/Python-HTTP+Server-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+</div>
+
+| Technology | Version | Purpose |
+|:---|:---:|:---|
+| **[Anime.js](https://animejs.com/)** | v4.0.0 | Core animation engine — tweens, keyframes, spring, scroll |
+| **[Three.js](https://threejs.org/)** | r172 | 3D WebGL rendering, GLTF/GLB model loading |
+| **[Draco](https://google.github.io/draco/)** | WASM | Google's mesh compression for fast GLB loading |
+| **Python** | 3.x | Local HTTP server (`server.py`) |
+| **HTML5 / CSS3 / JS** | — | All frontend — vanilla, zero framework |
 
 ---
 
 ## 📦 Project Structure
 
 ```
-animejs.com/
-├── index.html                    # Main homepage (Fixed relative paths)
-├── documentation.html            # API documentation (Fixed relative paths)
-├── easing-editor.html            # Easing functions editor
-├── learn.html                    # Learning resources
+animejs.com-clone/
+│
+├── index.html                      # 🏠 Main homepage (patched paths)
+├── documentation.html              # 📖 API documentation (patched paths)
+├── easing-editor.html              # 🎛️ Interactive easing editor
+├── learn.html                      # 🎓 Learning resources
+├── video-frame-extractor.html      # 🎞️ Browser-based frame extraction tool
+│
+├── server.py                       # 🐍 Custom Python HTTP server
+├── extract_frames.py               # 🎞️ Python video frame extraction utility
+│
 ├── assets/
 │   ├── css/
-│   │   ├── styles.css            # Main stylesheet
-│   │   └── fix-layers.css        # Visual visibility and layer fix
+│   │   ├── styles.css              # 🎨 Main stylesheet
+│   │   └── fix-layers.css          # 🩹 Z-index & visibility layer fix
 │   ├── js/
-│   │   ├── scripts.js            # Core JavaScript (Three.js bundled)
-│   │   └── camera-model.js       # Custom 3D Interaction script
-│   ├── models/                   # Recovered 3D GLB models (22 files)
+│   │   ├── scripts.js              # ⚙️ Core JS (Three.js bundled)
+│   │   └── camera-model.js         # 📷 Custom 3D Camera Model script
+│   ├── models/                     # 🧊 22 Recovered GLB models (Draco)
 │   │   ├── module-animate-01.glb
 │   │   ├── module-timer-01.glb
-│   │   └── ...
-│   ├── draco/                    # Draco mesh decoder
+│   │   └── ... (22 total)
+│   ├── draco/                      # 🗜️ Draco WASM mesh decoder
 │   │   ├── draco_wasm_wrapper.js
 │   │   └── draco_decoder.wasm
-│   └── images/                   # Static assets & Preview
-├── sponsors/                     # Recovered Sponsor data fragments
-└── README.md                     # This file
+│   └── images/                     # 🖼️ Static assets & preview
+│
+├── documentation/                  # 📂 Documentation sub-pages
+├── easing-editor/                  # 📂 Easing editor assets
+├── extracted_frames/               # 🎞️ Output from frame extractor
+├── media/pages/sponsors/           # 📂 Sponsor media assets
+├── sponsors/                       # 📂 Recovered sponsor data fragments
+│
+├── v2/                             # 🏛️ Legacy Anime.js v2 website
+├── v3/                             # 🏛️ Legacy Anime.js v3 website
+│
+├── CONTRIBUTING.md                 # 🤝 Contribution guidelines
+├── LICENSE                         # 📄 MIT License
+└── README.md
 ```
 
 ---
@@ -78,60 +153,132 @@ animejs.com/
 ## 🏃 Getting Started
 
 ### Prerequisites
+- Python 3.x *(for local server)*
+- Modern web browser: Chrome, Firefox, or Edge
 
-- Python 3.x (for local server)
-- Modern web browser (Chrome, Firefox, Edge)
+> [!IMPORTANT]
+> You **must** serve via HTTP. Opening `index.html` directly as `file://` causes **CORS errors** that prevent 3D models from loading.
 
 ### Run Locally
 
+**Option 1 — Custom Python server (recommended):**
 ```bash
-# Clone the repository
 git clone https://github.com/Tcode-Motion/animejs.com-clone.git
 cd animejs.com-clone
-
-# Start the local server
-python -m http.server 8000
-
-# Open in browser
-# Navigate to http://localhost:8000
+python server.py
 ```
 
-> ⚠️ **Important**: You must use a local HTTP server. Opening `index.html` directly via `file://` will cause CORS errors and prevent 3D models from loading.
+**Option 2 — Standard Python HTTP server:**
+```bash
+git clone https://github.com/Tcode-Motion/animejs.com-clone.git
+cd animejs.com-clone
+python -m http.server 8000
+```
+
+Then open **[http://localhost:8000](http://localhost:8000)** 🎉
 
 ---
 
-## 📋 API Modules
+## 📋 API Modules (11 Total)
 
 | Module | Description |
-|--------|-------------|
-| **Animation** | Core animation API with tweens and keyframes |
-| **Timer** | Precise timing controls and callbacks |
-| **Timeline** | Sequence and synchronize multiple animations |
-| **Stagger** | Create staggered animation effects |
-| **Draggable** | Make elements draggable with physics |
-| **Scroll** | Scroll-linked animation observer |
-| **Scope** | Responsive animations with media queries |
-| **SVG** | Animate SVG paths and shapes |
-| **Spring** | Physics-based spring animations |
-| **WAAPI** | Web Animations API integration |
-| **Easings** | 40+ built-in easing functions |
+|:---|:---|
+| ⚡ **Animation** | Core animation API with tweens and keyframes |
+| ⏱️ **Timer** | Precise timing controls and callbacks |
+| 🎬 **Timeline** | Sequence and synchronize multiple animations |
+| 🌀 **Stagger** | Create staggered animation effects |
+| 🖱️ **Draggable** | Make elements draggable with physics |
+| 📜 **Scroll** | Scroll-linked animation observer |
+| 📐 **Scope** | Responsive animations with media queries |
+| ✏️ **SVG** | Animate SVG paths and shapes |
+| 🌱 **Spring** | Physics-based spring animations |
+| 🌐 **WAAPI** | Web Animations API integration |
+| 🎛️ **Easings** | 40+ built-in easing functions |
+
+---
+
+## 🎞️ Frame Extractor Tools
+
+This repo includes two bonus utilities for extracting frames from Anime.js demo videos:
+
+**Browser tool:**
+```
+Open video-frame-extractor.html in your browser
+```
+
+**Python script:**
+```bash
+python extract_frames.py
+# → Outputs frames to extracted_frames/
+```
+
+---
+
+## 🏛️ Legacy Versions
+
+The repo also includes archived versions of the Anime.js website:
+
+| Version | Folder | Notes |
+|:---:|:---:|:---|
+| **v2** | `v2/` | Legacy Anime.js v2 website |
+| **v3** | `v3/` | Legacy Anime.js v3 website |
+| **v4** | `(root)` | Current — fully patched & enhanced |
 
 ---
 
 ## 🙏 Credits
 
-- **Anime.js** by [Julian Garnier](https://github.com/juliangarnier/anime) — Original animation engine
-- **Three.js** — 3D rendering engine
-- **Draco** — Mesh compression by Google
+| Project | Author | Link |
+|:---|:---|:---|
+| **Anime.js** | Julian Garnier | [github.com/juliangarnier/anime](https://github.com/juliangarnier/anime) |
+| **Three.js** | Three.js Authors | [threejs.org](https://threejs.org/) |
+| **Draco** | Google | [google.github.io/draco](https://google.github.io/draco/) |
+
+---
+
+## 👨‍💻 Author
+
+<div align="center">
+
+**Tanmoy — Tcode-Motion**
+
+*Developer focused on Automation, AI, and Innovation*
+
+| Project | Description |
+|:---|:---|
+| 🧠 **Project JARVIS** | Building a personal AI assistant in Python |
+| 💻 **Stark OS** | Sci-Fi User Interface for web environments |
+| 🎨 **3D Visuals** | Particle systems and 3D experiences with Three.js |
+| 🛡️ **Security** | Penetration testing with Termux tools |
+
+[![GitHub](https://img.shields.io/badge/GitHub-Tcode--Motion-181717?style=for-the-badge&logo=github)](https://github.com/Tcode-Motion)
+[![YouTube](https://img.shields.io/badge/YouTube-Sach%20Ka%20Switch-FF0000?style=for-the-badge&logo=youtube)](https://youtube.com/@sachkaswitch)
+
+*"Predict the future by coding it." ⚡*
+
+</div>
+
+---
+
+## 🤝 Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines. Improvements welcome for:
+- 🧊 Additional recovered GLB models
+- 🎨 UI enhancements and fixes
+- 🌐 Cross-browser compatibility patches
+- 📖 Documentation improvements
 
 ---
 
 ## 📄 License
 
-This project uses Anime.js which is licensed under the [MIT License](https://github.com/juliangarnier/anime/blob/master/LICENSE.md).      
+MIT License — see [LICENSE](LICENSE) for details.
+Original Anime.js licensed under [MIT](https://github.com/juliangarnier/anime/blob/master/LICENSE.md) by Julian Garnier.
 
 ---
 
-<p align="center">
-  Made with ❤️ by <a href="https://github.com/Tcode-Motion">Tanmoy</a>
-</p>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b35,50:3d1a00,100:0d0d0d&height=120&section=footer&text=🎬%20Animate%20Everything&fontSize=22&fontColor=ff6b35&animation=fadeIn&fontAlignY=65" width="100%"/>
+
+</div>
