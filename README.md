@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=FF6B35&center=true&vCenter=true&width=800&lines=🎬+Anime.js+v4.0.0+Website+—+Locally+Hosted+%26+Enhanced;🧊+22+Recovered+3D+GLB+Models+with+Draco+Compression;📷+Custom+Camera+Lens+3D+Model+Added;🌊+Scroll+Animations+%2B+IntersectionObserver+Triggers;⚡+Three.js+r172+%2B+GLTF%2FGLB+Pipeline;🛠️+Custom+fix-layers.css+%2B+Routing+Patches;🎯+11+Interactive+API+Modules+with+Live+Demos)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=FF6B35&center=true&vCenter=true&width=800&lines=🎬+Anime.js+v4.0.0+Website+—+Locally+Hosted+%26+Enhanced;🧊+22+Recovered+3D+GLB+Models+with+Draco+Compression;🌊+Scroll+Animations+%2B+IntersectionObserver+Triggers;⚡+Three.js+r172+%2B+GLTF%2FGLB+Pipeline;🛠️+Custom+fix-layers.css+%2B+Routing+Patches;🎯+11+Interactive+API+Modules+with+Live+Demos)](https://git.io/typing-svg)
 
 </div>
 
@@ -24,8 +24,8 @@
 
 <div align="center">
 
-[![Star](https://img.shields.io/github/stars/Tcode-Motion/animejs.com-clone?style=for-the-badge&color=yellow)](https://github.com/Tcode-Motion/animejs.com-clone/stargazers)
-[![Commits](https://img.shields.io/github/commit-activity/t/Tcode-Motion/animejs.com-clone?style=for-the-badge&color=ff6b35&label=Commits)](https://github.com/Tcode-Motion/animejs.com-clone/commits)
+[![Star](https://img.shields.io/github/stars/Tcode-Motion/animejs-clone?style=for-the-badge&color=yellow)](https://github.com/Tcode-Motion/animejs-clone/stargazers)
+[![Commits](https://img.shields.io/github/commit-activity/t/Tcode-Motion/animejs-clone?style=for-the-badge&color=ff6b35&label=Commits)](https://github.com/Tcode-Motion/animejs-clone/commits)
 [![Original](https://img.shields.io/badge/🌐_Original-animejs.com-ff6b35?style=for-the-badge)](https://animejs.com/)
 [![Author](https://img.shields.io/badge/Author-Tcode--Motion-181717?style=for-the-badge&logo=github)](https://github.com/Tcode-Motion)
 
@@ -52,7 +52,7 @@
 
 <div align="center">
 
-![Anime.js Clone Preview](https://raw.githubusercontent.com/Tcode-Motion/animejs.com-clone/master/Screenshot%202026-02-11%20001134.png)
+![Anime.js Clone Preview](https://raw.githubusercontent.com/Tcode-Motion/animejs-clone/master/Screenshot%202026-02-11%20001134.png)
 
 </div>
 
@@ -60,7 +60,7 @@
 
 ## 🚀 About
 
-A fully patched, locally-hostable clone of the [Anime.js v4](https://animejs.com/) website — the world's most popular JavaScript animation engine. This project recovers all 22 Draco-compressed GLB 3D models, fixes all broken paths, adds a custom Camera Lens model, resolves Z-index layer conflicts, and serves the complete documentation hub including the interactive Easing Editor.
+A fully patched, locally-hostable clone of the [Anime.js v4](https://animejs.com/) website. This project recovers all 22 Draco-compressed GLB 3D models, fixes all broken paths, resolves Z-index layer conflicts, and serves the complete documentation hub including the interactive Easing Editor.
 
 > 🎯 *All 22 models recovered. All paths fixed. Full docs. Fully yours.*
 
@@ -76,7 +76,6 @@ A fully patched, locally-hostable clone of the [Anime.js v4](https://animejs.com
 | 📱 **Responsive** | Works on desktop and mobile browsers |
 | 🎯 **Interactive Demos** | Live code examples for every API feature in the documentation |
 | 🛠️ **Layer Fix** | Custom `fix-layers.css` resolves Z-index stacking and visibility conflicts |
-| 📷 **Camera Lens Model** | Custom high-visibility 3D Camera Model added for enhanced hero interaction |
 | 📖 **Full Docs Hub** | Complete documentation pages including Easing Editor and Learn section |
 | 🎞️ **Frame Extractor** | Built-in `video-frame-extractor.html` + `extract_frames.py` utility tools |
 | 🏛️ **Version Archive** | Includes `v2/` and `v3/` legacy Anime.js website versions |
@@ -107,45 +106,44 @@ A fully patched, locally-hostable clone of the [Anime.js v4](https://animejs.com
 ## 📦 Project Structure
 
 ```
-animejs.com-clone/
-│
-├── index.html                      # 🏠 Main homepage (patched paths)
-├── documentation.html              # 📖 API documentation (patched paths)
-├── easing-editor.html              # 🎛️ Interactive easing editor
-├── learn.html                      # 🎓 Learning resources
-├── video-frame-extractor.html      # 🎞️ Browser-based frame extraction tool
-│
-├── server.py                       # 🐍 Custom Python HTTP server
-├── extract_frames.py               # 🎞️ Python video frame extraction utility
-│
-├── assets/
-│   ├── css/
-│   │   ├── styles.css              # 🎨 Main stylesheet
-│   │   └── fix-layers.css          # 🩹 Z-index & visibility layer fix
-│   ├── js/
-│   │   ├── scripts.js              # ⚙️ Core JS (Three.js bundled)
-│   │   └── camera-model.js         # 📷 Custom 3D Camera Model script
-│   ├── models/                     # 🧊 22 Recovered GLB models (Draco)
-│   │   ├── module-animate-01.glb
-│   │   ├── module-timer-01.glb
-│   │   └── ... (22 total)
-│   ├── draco/                      # 🗜️ Draco WASM mesh decoder
-│   │   ├── draco_wasm_wrapper.js
-│   │   └── draco_decoder.wasm
-│   └── images/                     # 🖼️ Static assets & preview
-│
-├── documentation/                  # 📂 Documentation sub-pages
-├── easing-editor/                  # 📂 Easing editor assets
-├── extracted_frames/               # 🎞️ Output from frame extractor
-├── media/pages/sponsors/           # 📂 Sponsor media assets
-├── sponsors/                       # 📂 Recovered sponsor data fragments
-│
-├── v2/                             # 🏛️ Legacy Anime.js v2 website
-├── v3/                             # 🏛️ Legacy Anime.js v3 website
-│
-├── CONTRIBUTING.md                 # 🤝 Contribution guidelines
-├── LICENSE                         # 📄 MIT License
-└── README.md
+animejs-clone/
+|
+|-- index.html                      # Main homepage (patched paths)
+|-- documentation.html              # API documentation (patched paths)
+|-- easing-editor.html              # Interactive easing editor
+|-- learn.html                      # Learning resources
+|-- video-frame-extractor.html      # Browser-based frame extraction tool
+|
+|-- server.py                       # Custom Python HTTP server (routing patches)
+|-- extract_frames.py               # Python video frame extraction utility
+|
+|-- assets/
+|   |-- css/
+|   |   |-- styles.css@v=4.3.5-6.css  # Main stylesheet
+|   |   |-- fix-layers.css            # Z-index and visibility layer fix
+|   |   `-- camera-model.css          # Disabled stub, no overrides
+|   |-- js/
+|   |   |-- scripts.js@v=4.3.5-6      # Core JS (Three.js bundled)
+|   |   `-- camera-model.js           # Disabled stub, GLB models load directly
+|   |-- models/                       # 22 recovered GLB models (Draco)
+|   |-- draco/                        # Draco WASM mesh decoder
+|   |-- fonts/                        # Berkeley Mono, DINish, Digital-7 Mono
+|   |-- json/easings.json             # Easing data
+|   |-- videos/                       # Learn course teaser video
+|   `-- images/                       # Logo, favicon, icons, preview
+|
+|-- documentation/                  # Documentation sub-pages
+|-- easing-editor/                  # Easing editor assets
+|-- extracted_frames/               # 20 frames from the teaser video
+|-- media/pages/sponsors/           # Sponsor media assets
+|-- sponsors/                       # Recovered sponsor data fragments
+|
+|-- v2/                             # Legacy Anime.js v2 website
+|-- v3/                             # Legacy Anime.js v3 website
+|
+|-- CONTRIBUTING.md                 # Contribution guidelines
+|-- LICENSE                         # MIT License
+`-- README.md
 ```
 
 ---
@@ -161,21 +159,19 @@ animejs.com-clone/
 
 ### Run Locally
 
-**Option 1 — Custom Python server (recommended):**
+**Option 1 - Custom Python server (recommended):**
 ```bash
-git clone https://github.com/Tcode-Motion/animejs.com-clone.git
-cd animejs.com-clone
+git clone https://github.com/Tcode-Motion/animejs-clone.git
+cd animejs-clone
 python server.py
 ```
 
-**Option 2 — Standard Python HTTP server:**
-```bash
-git clone https://github.com/Tcode-Motion/animejs.com-clone.git
-cd animejs.com-clone
-python -m http.server 8000
-```
+Then open **[http://localhost:8000](http://localhost:8000)**
 
-Then open **[http://localhost:8000](http://localhost:8000)** 🎉
+Use Option 1 for the full site. server.py adds the clean URL routing
+(for example /documentation and /learn) and the v2/v3 asset fallback.
+A plain `python -m http.server 8000` serves the homepage, but those
+clean routes and fallbacks will not work under it.
 
 ---
 
@@ -197,7 +193,7 @@ Then open **[http://localhost:8000](http://localhost:8000)** 🎉
 
 ---
 
-## 🎞️ Frame Extractor Tools
+## Frame Extractor Tools
 
 This repo includes two bonus utilities for extracting frames from Anime.js demo videos:
 
@@ -208,9 +204,16 @@ Open video-frame-extractor.html in your browser
 
 **Python script:**
 ```bash
+pip install opencv-python
 python extract_frames.py
-# → Outputs frames to extracted_frames/
 ```
+
+Note: extract_frames.py currently reads hardcoded local Windows paths
+for the video and the output folder. Edit `video_path` and `output_dir`
+at the top of the script before running it. The teaser video it was
+used on ships in this repo at
+`assets/videos/learn-animejs-course-teaser.mp4`, and its 20 extracted
+frames are already in `extracted_frames/`.
 
 ---
 
